@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Nook - Artigos Modernos para Casa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <img src="loading.png" alt="My Nook" class="loading-logo">
+            <div class="loading-bar-container">
+                <div class="loading-bar">
+                    <div class="loading-progress"></div>
+                </div>
+            </div>
+            <p class="loading-text">Preparando sua experiência...</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="main-content hidden">
+        <!-- Header -->
+        <header class="header">
+            <nav class="nav">
+                <div class="logo">
+                    <img src="logo.png" alt="My Nook Logo" class="logo-image">
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </header>
+
+    <!-- Hero Section -->
+    <!-- Para usar imagens de fundo:
+         - Desktop: coloque 'backg.png' na mesma pasta
+         - Mobile: coloque 'backg-mobile.png' na mesma pasta
+         O sistema automaticamente usará a imagem correta para cada dispositivo -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Elegância e conforto <span class="highlight">redefinindo seu lar</span></h1>
+            <p class="hero-subtitle">Descubra artigos únicos e exclusivos que combinam elegância, minimalismo e funcionalidade para criar ambientes extraordinários.</p>
+            <button class="cta-button" onclick="scrollToSection('produtos')">Explore Nossa Coleção</button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 2L2 7V10C2 16 6 20.5 12 22C18 20.5 22 16 22 10V7L12 2Z" stroke="currentColor" fill="none" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Exclusividade</h3>
+                    <p>Produtos únicos e diferentes do comum, selecionados especialmente para você.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2" stroke="currentColor" fill="none" stroke-width="2"/>
+                            <circle cx="9" cy="9" r="2" stroke="currentColor" fill="none" stroke-width="2"/>
+                            <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" stroke="currentColor" fill="none" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Design Moderno</h3>
+                    <p>Cada peça é cuidadosamente escolhida para trazer modernidade ao seu lar.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M20 6L9 17L4 12" stroke="currentColor" fill="none" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Minimalismo</h3>
+                    <p>Simplicidade elegante que valoriza cada ambiente com sofisticação.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produtos" class="products">
+        <div class="container">
+            <h2 class="section-title">Nossa Coleção</h2>
+            <p class="section-subtitle">Artigos cuidadosamente selecionados para transformar sua casa</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image">
+                            <svg viewBox="0 0 100 100">
+                                <rect x="20" y="30" width="60" height="40" rx="5" stroke="#ddd" fill="none" stroke-width="2"/>
+                                <circle cx="35" cy="45" r="8" stroke="#ddd" fill="none" stroke-width="2"/>
+                                <circle cx="65" cy="45" r="8" stroke="#ddd" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Decoração Moderna</h3>
+                        <p>Peças únicas para dar personalidade aos seus ambientes</p>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image">
+                            <svg viewBox="0 0 100 100">
+                                <rect x="25" y="25" width="50" height="50" rx="3" stroke="#ddd" fill="none" stroke-width="2"/>
+                                <path d="M35 45 L45 55 L65 35" stroke="#ddd" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Utensílios Funcionais</h3>
+                        <p>Design e praticidade unidos em cada produto</p>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image">
+                            <svg viewBox="0 0 100 100">
+                                <circle cx="50" cy="60" r="15" stroke="#ddd" fill="none" stroke-width="2"/>
+                                <path d="M50 45 Q50 30 40 25" stroke="#ddd" fill="none" stroke-width="2"/>
+                                <path d="M50 45 Q50 30 60 25" stroke="#ddd" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Vasos & Plantas</h3>
+                        <p>Traga vida e naturalidade para seus espaços</p>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image">
+                            <svg viewBox="0 0 100 100">
+                                <rect x="20" y="40" width="60" height="30" rx="2" stroke="#ddd" fill="none" stroke-width="2"/>
+                                <circle cx="30" cy="55" r="3" stroke="#ddd" fill="none" stroke-width="1"/>
+                                <circle cx="50" cy="55" r="3" stroke="#ddd" fill="none" stroke-width="1"/>
+                                <circle cx="70" cy="55" r="3" stroke="#ddd" fill="none" stroke-width="1"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Iluminação</h3>
+                        <p>Crie atmosferas únicas com nossa seleção de luminárias</p>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image">
+                            <svg viewBox="0 0 100 100">
+                                <rect x="30" y="35" width="40" height="30" rx="3" stroke="#ddd" fill="none" stroke-width="2"/>
+                                <path d="M35 50 L45 50 M55 50 L65 50" stroke="#ddd" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Organização</h3>
+                        <p>Soluções elegantes para manter tudo em seu lugar</p>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image">
+                            <svg viewBox="0 0 100 100">
+                                <rect x="25" y="30" width="50" height="40" rx="5" stroke="#ddd" fill="none" stroke-width="2"/>
+                                <path d="M40 45 L50 55 L60 40" stroke="#ddd" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Arte & Quadros</h3>
+                        <p>Expresse sua personalidade através da arte</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Sobre a My Nook</h2>
+                    <p>Nascemos da paixão por criar espaços únicos e especiais. Acreditamos que cada canto da sua casa merece atenção e cuidado especial.</p>
+                    <p>Nossa missão é oferecer artigos modernos, elegantes e diferentes do comum, para que você possa transformar sua casa em um verdadeiro refúgio pessoal.</p>
+                    <p>Cada produto em nossa coleção é cuidadosamente selecionado, priorizando qualidade, design e exclusividade.</p>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-element">
+                        <svg viewBox="0 0 200 200">
+                            <circle cx="100" cy="100" r="80" stroke="#f0f0f0" fill="none" stroke-width="2"/>
+                            <circle cx="100" cy="100" r="60" stroke="#e0e0e0" fill="none" stroke-width="2"/>
+                            <circle cx="100" cy="100" r="40" stroke="#d0d0d0" fill="none" stroke-width="2"/>
+                            <circle cx="100" cy="100" r="20" stroke="#c0c0c0" fill="none" stroke-width="2"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="section-subtitle">Estamos aqui para ajudar você a encontrar os produtos perfeitos</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M21 10C21 17L12 23L3 17V10H21" stroke="currentColor" fill="none" stroke-width="2"/>
+                                <path d="M21 10L12 17L3 10" stroke="currentColor" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contato@mynook.com.br</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M22 16.92V19A2 2 0 0 1 20 21H4A2 2 0 0 1 2 19V16.92" stroke="currentColor" fill="none" stroke-width="2"/>
+                                <path d="M7 13L12 18L17 13" stroke="currentColor" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Telefone</h3>
+                            <p>(11) 99999-9999</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M21 10C21 17L12 23L3 17V10H21" stroke="currentColor" fill="none" stroke-width="2"/>
+                                <circle cx="12" cy="10" r="3" stroke="currentColor" fill="none" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Horário</h3>
+                            <p>Segunda à Sexta: 9h às 18h</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Seu email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Sua mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="My Nook Logo" class="footer-logo-image">
+                </div>
+                <p>&copy; 2024 My Nook. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
